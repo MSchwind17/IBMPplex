@@ -13,7 +13,8 @@ import LocaleAPI from '@carbon/ibmdotcom-services/es/services/Locale/Locale';
  *
  * @private
  */
-function _init() {
+function 
+  init() {
   LocaleAPI.getLang().then(lang => {
     loadNonLatinPlex(lang.lc);
   });
